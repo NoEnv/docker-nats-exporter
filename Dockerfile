@@ -1,4 +1,4 @@
-FROM golang:1.27-alpine3.24
+FROM golang:1.27-alpine3.25
 
 WORKDIR /go/src/github.com/nats-io/prometheus-nats-exporter
 RUN apk add --no-cache --purge --clean-protected -u git \
